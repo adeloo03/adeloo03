@@ -18,4 +18,4 @@ Computer Science student at Leiden University, graduating in 2027 and starting a
 
 Looking for a six-month graduation internship, and building small tools for my own setup in the meantime.
 
-📄 [CV](link) · 💼 [LinkedIn](https://linkedin.com/in/abel-deloo) · ✉️ abel.deloo@gmail.com
+📄 [CV](https://github.com/adeloo03/adeloo03/blob/main/Abel_Deloo_CV.pdf) · 💼 [LinkedIn](https://linkedin.com/in/abel-deloo) · ✉️ abel.deloo@gmail.com
