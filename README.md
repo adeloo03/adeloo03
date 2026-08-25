@@ -8,11 +8,11 @@ Computer Science student at Leiden University, graduating in 2027 and starting a
 
 ### Things I've built
 
-**Insect sound classification for Naturalis Biodiversity Center** — a classifier that identifies 459 insect species from raw field recordings, built in a team of six for automated biodiversity monitoring. We compared a CNN (EfficientNet) against a spectrogram transformer (PaSST) on a learnable audio frontend, evaluated on macro-averaged F1 because of heavy class imbalance, and shipped timestamped, confidence-scored output that plugs into the client's ARISE platform. *Code is not public: the work belongs to the client.* Happy to walk through the approach and the trade-offs.
+**Insect sound classification for Naturalis Biodiversity Center** - a classifier that identifies 459 insect species from raw field recordings, built in a team of six for automated biodiversity monitoring. We compared a CNN (EfficientNet) against a spectrogram transformer (PaSST) on a learnable audio frontend, evaluated on macro-averaged F1 because of heavy class imbalance, and shipped timestamped, confidence-scored output that plugs into the client's ARISE platform. *Code is not public: the work belongs to the client.* Happy to walk through the approach and the trade-offs.
 
-**Home server** — Ubuntu Server on repurposed hardware running self-hosted services in Docker behind an Nginx reverse proxy, with SSH hardening, UFW, Fail2ban, and DNS and SSL for my own domain. Configuration and notes: [link to your homelab repo]
+**Home server** - Ubuntu Server on repurposed hardware running self-hosted services in Docker behind an Nginx reverse proxy, with SSH hardening, UFW, Fail2ban, and DNS and SSL for my own domain. Configuration and notes: [link to your homelab repo]
 
-**TerraceTime** — a real-time seat availability app for hospitality, built in a multidisciplinary team of six during my Technology-Based Entrepreneurship minor at TU Delft. We validated it through 26 user interviews before building.
+**TerraceTime** - a real-time seat availability app for hospitality, built in a multidisciplinary team of six during my Technology-Based Entrepreneurship minor at TU Delft. We validated it through 26 user interviews before building.
 
 ### Currently
 
